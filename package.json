@@ -9,6 +9,9 @@
   "license": "ISC",
   "devDependencies": {
     "@playwright/test": "^1.47.2",
-    "@types/node": "^22.7.4"
+    "@types/node": "^22.20.0"
+  },
+  "dependencies": {
+    "save-dev": "^0.0.1-security"
   }
 }
